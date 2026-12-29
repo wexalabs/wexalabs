@@ -1,46 +1,28 @@
+![WEXA Labs — Software engineering, cybersecurity, artificial intelligence and game development](./wexa.svg)
 
-<div align="center">
+We build apps, games and tools for creative teams. Our work spans cybersecurity and applied AI, with a focus on keeping personal data private and giving people control over automated decisions.
 
-# WEXA LABS
+## Projects in development
 
-`ENGINEERING · SECURITY · INTELLIGENCE`
+**The Orb** · `Unity` `C#`  
+Two players reach for the same orb. Every second earns a point. Pull your hand away to bank your score before the orb explodes.
 
-Independent Technology Research & Development
+**Wexa Store** · `Telegram Mini App` `Python`  
+A storefront for games and subscriptions. Buyers can browse in four languages, choose a currency and track orders inside Telegram.
 
----
+**WEXA Festival** · `FastAPI` `PostgreSQL`  
+A competition platform for musicians who play the Persian tar. Automated checks flag video issues for review, while judges score the performances.
 
-![Software](https://img.shields.io/badge/SOFTWARE-ENGINEERING-161b22?style=for-the-badge)
-![Security](https://img.shields.io/badge/CYBER-SECURITY-161b22?style=for-the-badge)
-![AI](https://img.shields.io/badge/ARTIFICIAL-INTELLIGENCE-161b22?style=for-the-badge)
+## Tools we use
 
-</div>
+![Python, JavaScript, Android, FastAPI, Unity and Docker](./tools.svg)
 
-## About Us
+## GitHub activity
 
-WEXA Labs focuses on software engineering, cybersecurity, artificial intelligence, and advanced technology development.
+[![Followers](https://img.shields.io/github/followers/wexalabs?style=flat-square&label=Followers&labelColor=20242a&color=50565e)](https://github.com/wexalabs?tab=followers)
+[![Stars received](https://img.shields.io/github/stars/wexalabs?style=flat-square&label=Stars&labelColor=20242a&color=50565e)](https://github.com/wexalabs?tab=repositories&sort=stargazers)
+[![Last profile update](https://img.shields.io/github/last-commit/wexalabs/wexalabs?style=flat-square&label=Profile%20updated&labelColor=20242a&color=50565e)](https://github.com/wexalabs/wexalabs/commits/main/)
 
-## Areas of Development
+[Browse repositories](https://github.com/wexalabs?tab=repositories) · [Start a public conversation](https://github.com/wexalabs/wexalabs/issues/new)
 
-- Software Engineering
-- Cybersecurity & Research
-- Artificial Intelligence
-- Web & Mobile Applications
-- Game Development
-- Automation Systems
-
-## Engineering Principles
-
-- Security by Design
-- Performance & Reliability
-- Privacy First
-- Continuous Innovation
-
----
-
-<div align="center">
-
-**WEXA LABS © 2026**
-
-*Engineering Beyond Boundaries.*
-
-</div>
+For project questions or collaboration ideas, mention the project name in your issue. Please keep private details out of public posts.
